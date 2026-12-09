@@ -1,20 +1,20 @@
 {
-  "name": "once_py",
-  "package": "once-py",
-  "version": "1.0.0",
-  "title": "مكتبة once_py — مكتبة once للغة APL للغة APL",
-  "description": "مكتبة once للغة APL. كلمات عربية للغة APL تلف حزمة once.",
-  "entry": "once_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "once-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "once_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-once_py"
+ "name": "once_py",
+ "package": "once-py",
+ "version": "1.0.0",
+ "title": "مكتبة once_py للغة APL",
+ "description": "مكتبة once للغة APL. كلمات عربية للغة APL تلف حزمة once.",
+ "entry": "once_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "once-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "once_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-once_py"
 }
